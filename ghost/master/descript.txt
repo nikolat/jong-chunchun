@@ -10,3 +10,5 @@ shiori,shiori.dll
 icon,icon.ico
 readme.charset,UTF-8
 balloon,ふきだし７ No.1（赤）
+metainfo,https://raw.githubusercontent.com/nikolat/jong-chunchun/main/.ukagaka/
+githubrepo,https://github.com/nikolat/jong-chunchun

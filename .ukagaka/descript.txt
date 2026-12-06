@@ -1,0 +1,11 @@
+//meta info
+type,ghost
+name,雀-チュンチュン
+uuid,jrINrfJtugwRhY84Ym+MUw==
+sakura.name,チュンチュン
+kero.name,none
+craftman,Don
+craftmanurl,https://nikolat.github.io/
+homeurl,https://raw.githubusercontent.com/nikolat/jong-chunchun/main/
+languages,Japanese
+tags,all-ages,mahjong
