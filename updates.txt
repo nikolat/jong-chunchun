@@ -1,7 +1,8 @@
 charset,UTF-8
+file,.ukagaka/descript.txt77c6510cb7acbe510e3327ec84548bfesize=290date=2012-12-21T00:00:00
 file,ghost/master/MahjongAI.txt362d9e86a57fc68ce47b80421a72b673size=20941date=2012-12-21T00:00:00
 file,ghost/master/OnMahjong.txt38102711cdf4eaac85059cca0978b3ccsize=22996date=2012-12-21T00:00:00
-file,ghost/master/descript.txt08306fadbc5a0221b26077eba0a07732size=312date=2012-12-21T00:00:00
+file,ghost/master/descript.txt78de0a2ed054a214645d02d56d8a7398size=444date=2012-12-21T00:00:00
 file,ghost/master/dict/event.txt83b8dc95a8770756e54ebad407084c27size=4633date=2012-12-21T00:00:00
 file,ghost/master/dict/resource.txt77db6b6934a80b699496d8d14ad32e6esize=577date=2012-12-21T00:00:00
 file,ghost/master/ex/Nostr/nostr.kis5049889493648454f8c58196eb4e42a0size=2361date=2012-12-21T00:00:00
